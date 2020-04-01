@@ -1,1 +1,1 @@
-Welcome to the Website wiki!
+Welcome to the [Website](https://github.com/Cambera/Website/wiki/Website) wiki!
